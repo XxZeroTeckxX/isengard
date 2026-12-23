@@ -1,5 +1,11 @@
 # Isengard
 
+[![Baixar](https://img.shields.io/badge/baixar-isengard--app.pages.dev-2ea44f)](https://isengard-app.pages.dev)
+![Windows 10 ou 11](https://img.shields.io/badge/Windows-10%20ou%2011-0078D4)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![Mais de 2.400 testes](https://img.shields.io/badge/testes-mais%20de%202.400-brightgreen)
+[![Varredura de segredos](https://github.com/XxZeroTeckxX/isengard/actions/workflows/segredos.yml/badge.svg?branch=main)](https://github.com/XxZeroTeckxX/isengard/actions/workflows/segredos.yml)
+
 Aplicativo gratuito para Windows que reúne investimentos do Brasil e dos Estados Unidos em um só
 lugar, com atualização automática e a carteira guardada só no computador de quem usa.
 
@@ -62,6 +68,7 @@ Mais detalhes em [docs/ARQUITETURA.md](docs/ARQUITETURA.md).
 
 ## Sobre este repositório
 
-Aqui estão a apresentação e a arquitetura do projeto. O código-fonte do Isengard é fechado.
+Aqui estão a apresentação e a arquitetura do projeto. O código-fonte do Isengard é fechado. Para
+relatar uma falha de segurança em particular, veja [SECURITY.md](SECURITY.md).
 
 Copyright © 2026 Luiz Henrique Egiert. Todos os direitos reservados: veja [LICENSE](LICENSE).
